@@ -16,7 +16,7 @@ In e-commerce, acquiring new customers is expensive. The goal of this analysis w
 ## What I Built
 - **Data Cleaning & Relational Modeling (MySQL 8.0):** Joined transactional tables (orders, customers, payments, order items), filtered out canceled/unavailable orders, and checked for duplicates and missing values to avoid double-counting revenue.
 - **Exploratory Data Analysis (SQL):** Analyzed monthly sales trends, order volumes, and revenue distribution across the marketplace.
-- **RFM Segmentation (SQL):** Built a **Recency, Frequency, Monetary** scoring model using **CTEs** and window functions (`NTILE`) to classify customers into actionable tiers (*Champions*, *Loyal*, *At Risk*, *Hibernating*).
+- **RFM Segmentation (SQL):** Built a **Recency, Frequency, Monetary** scoring model using **CTEs** and window functions to classify customers into actionable tiers (*Champions*, *Loyal*, *At Risk*, *Hibernating*).
 - **Interactive Dashboard (Tableau Public):** Visualized KPIs, sales seasonality, and RFM segment breakdowns with interactive filters for non-technical stakeholders.
 
 ## Key Insights & Recommendations
